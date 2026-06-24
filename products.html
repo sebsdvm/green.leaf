@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Our Sustainable Products - GreenLeaf Solutions">
+    <title>Our Products - GreenLeaf Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%234CAF50' d='M50 10C30 10 15 30 15 55c0 20 15 35 35 35s35-15 35-35c0-25-15-45-35-45zm0 80c-14 0-25-11-25-25 0-18 11-33 25-33s25 15 25 33c0 14-11 25-25 25z'/%3E%3Cpath fill='%2381C784' d='M50 35c-8 0-15 9-15 20s7 20 15 20 15-9 15-20-7-20-15-20z'/%3E%3C/svg%3E" alt="GreenLeaf Logo" class="logo-icon">
+                    <h1>GreenLeaf</h1>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="info.html">About</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h2>Our Sustainable Products</h2>
+            <p>Eco-friendly solutions for everyday life</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="home">Home</button>
+                <button class="filter-btn" data-category="office">Office</button>
+                <button class="filter-btn" data-category="personal">Personal</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="home">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=600&h=400&fit=crop" alt="Bamboo Kitchen Set" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3Cpolyline points='9 22 9 12 15 12 15 22'/%3E%3C/svg%3E" alt="Home"> Home & Kitchen
+                        </span>
+                        <h3>Bamboo Kitchen Set</h3>
+                        <p class="product-description">Complete kitchen utensil set made from sustainable bamboo. Durable, antibacterial, and fully biodegradable.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$49.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="personal">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&h=400&fit=crop" alt="Reusable Water Bottle" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'/%3E%3C/svg%3E" alt="Personal"> Personal Care
+                        </span>
+                        <h3>Reusable Water Bottle</h3>
+                        <p class="product-description">Insulated stainless steel bottle that keeps drinks hot or cold for 24 hours. BPA-free and endlessly reusable.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$29.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="office">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&h=400&fit=crop" alt="Recycled Paper Notebook" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20'/%3E%3Cpath d='M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z'/%3E%3C/svg%3E" alt="Office"> Office Supplies
+                        </span>
+                        <h3>Recycled Paper Notebook</h3>
+                        <p class="product-description">Premium notebook made from 100% post-consumer recycled paper. Vegan leather cover and acid-free pages.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$19.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="home">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=400&fit=crop" alt="Organic Cotton Tote Bag" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z'/%3E%3Cline x1='3' y1='6' x2='21' y2='6'/%3E%3Cpath d='M16 10a4 4 0 0 1-8 0'/%3E%3C/svg%3E" alt="Home"> Home & Living
+                        </span>
+                        <h3>Organic Cotton Tote Bag</h3>
+                        <p class="product-description">Sturdy shopping bag made from GOTS-certified organic cotton. Machine washable and built to last.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$14.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="personal">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb6dcaf?w=600&h=400&fit=crop" alt="Bamboo Toothbrush Pack" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M9 12l2 2 4-4'/%3E%3Cpath d='M20.4 14.93a9 9 0 1 0-6.36 6.36'/%3E%3C/svg%3E" alt="Personal"> Personal Care
+                        </span>
+                        <h3>Bamboo Toothbrush Pack</h3>
+                        <p class="product-description">Pack of 4 biodegradable toothbrushes with charcoal-infused bristles. Zero-waste packaging included.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$12.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="office">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=600&h=400&fit=crop" alt="Seed Pencils Set" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M12 19l7-7 3 3-7 7-3-3z'/%3E%3Cpath d='M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z'/%3E%3Cpath d='M2 2l7.586 7.586'/%3E%3Ccircle cx='11' cy='11' r='2'/%3E%3C/svg%3E" alt="Office"> Office Supplies
+                        </span>
+                        <h3>Seed Pencils Set</h3>
+                        <p class="product-description">Set of 12 pencils with seed capsules in the end. Plant them when they're too short to use and watch them grow!</p>
+                        <div class="product-footer">
+                            <span class="product-price">$24.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="home">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=600&h=400&fit=crop" alt="Soy Wax Candle Set" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z'/%3E%3Cpath d='M19 10v2a7 7 0 0 1-14 0v-2'/%3E%3Cline x1='12' y1='19' x2='12' y2='23'/%3E%3Cline x1='8' y1='23' x2='16' y2='23'/%3E%3C/svg%3E" alt="Home"> Home & Living
+                        </span>
+                        <h3>Soy Wax Candle Set</h3>
+                        <p class="product-description">Set of 3 hand-poured soy wax candles with essential oils. Reusable glass containers and cotton wicks.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$34.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="personal">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=400&fit=crop" alt="Recycled Backpack" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2z'/%3E%3C/svg%3E" alt="Personal"> Personal Accessories
+                        </span>
+                        <h3>Recycled Backpack</h3>
+                        <p class="product-description">Stylish backpack made from recycled plastic bottles. Water-resistant with laptop compartment.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$79.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card" data-category="office">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=600&h=400&fit=crop" alt="Refillable Pen Set" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9800' stroke-width='2' width='18' height='18'%3E%3Cpath d='M12 19l7-7 3 3-7 7-3-3z'/%3E%3Cpath d='M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z'/%3E%3Cpath d='M2 2l7.586 7.586'/%3E%3Ccircle cx='11' cy='11' r='2'/%3E%3C/svg%3E" alt="Office"> Office Supplies
+                        </span>
+                        <h3>Refillable Pen Set</h3>
+                        <p class="product-description">Elegant pen set with refillable ink cartridges. Made from recycled aluminum and sustainable wood.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$39.99</span>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%234CAF50' d='M50 10C30 10 15 30 15 55c0 20 15 35 35 35s35-15 35-35c0-25-15-45-35-45zm0 80c-14 0-25-11-25-25 0-18 11-33 25-33s25 15 25 33c0 14-11 25-25 25z'/%3E%3Cpath fill='%2381C784' d='M50 35c-8 0-15 9-15 20s7 20 15 20 15-9 15-20-7-20-15-20z'/%3E%3C/svg%3E" alt="GreenLeaf Logo" class="logo-icon">
+                        <h3>GreenLeaf Solutions</h3>
+                    </div>
+                    <p>Creating sustainable products for a better tomorrow.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="info.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>Email: info@greenleaf.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GreenLeaf Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
